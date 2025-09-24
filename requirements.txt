@@ -1,0 +1,25 @@
+# Core AI/ML Libraries
+openai>=1.12.0
+groq>=0.4.1
+
+# Environment and Configuration
+python-dotenv>=1.0.0
+
+# Jupyter Notebook Support
+ipython>=8.10.0
+jupyter>=1.0.0
+notebook>=6.5.0
+
+# HTTP Requests and API Handling
+requests>=2.31.0
+httpx>=0.24.0
+
+# Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional: Additional useful libraries for AI projects
+tiktoken>=0.5.0  # For token counting with OpenAI
+tenacity>=8.2.0  # For retry logic
+pydantic>=2.0.0  # For data validation
+rich>=13.0.0     # For beautiful terminal output
