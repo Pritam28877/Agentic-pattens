@@ -1,0 +1,11 @@
+pyproject.toml
+src/agentic_patterns/reflection_patten/__init.py
+src/agentic_patterns/reflection_patten/reflection_agent.py
+src/agentic_patterns/utils/__init__.py
+src/agentic_patterns/utils/completions.py
+src/agentic_patterns/utils/logging.py
+src/ai_agent_course.egg-info/PKG-INFO
+src/ai_agent_course.egg-info/SOURCES.txt
+src/ai_agent_course.egg-info/dependency_links.txt
+src/ai_agent_course.egg-info/requires.txt
+src/ai_agent_course.egg-info/top_level.txt

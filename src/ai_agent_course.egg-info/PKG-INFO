@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: ai-agent-course
+Version: 0.1.0
+Summary: AI Agent Course with Agentic Patterns
+Author-email: Your Name <your.email@example.com>
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: openai>=1.12.0
+Requires-Dist: groq>=0.4.1
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: ipython>=8.10.0
+Requires-Dist: jupyter>=1.0.0
+Requires-Dist: notebook>=6.5.0
+Requires-Dist: requests>=2.31.0
+Requires-Dist: httpx>=0.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: tiktoken>=0.5.0
+Requires-Dist: tenacity>=8.2.0
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: colorama
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: flake8>=4.0.0; extra == "dev"
+Requires-Dist: mypy>=0.950; extra == "dev"
