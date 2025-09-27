@@ -123,7 +123,7 @@ class ToolAgent:
         agent_chat_history = [user_prompt]
 
         tool_call_response = completions_create(
-            self.client, messages=tool_chat_history, model=self.model
+            self.client, tool_chat_history, self.model
         )
         tool_calls = extract_tag_content(str(tool_call_response), "tool_call")
 
